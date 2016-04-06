@@ -1,0 +1,1 @@
+Fhem module PM20 provides access and control to Avocent's Power Distribution Unit 10/20 Series (PM10/20 PDUs) in conjunction with Avocent's Advanced Console Server (ACS16/32 or ACS48) (see: [Avocent PM10/20](http://bit.ly/1SQ4vL6))
